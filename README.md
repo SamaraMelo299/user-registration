@@ -1,36 +1,50 @@
-# 🚀 User Registration — Fullstack Web Application
+# 🚀 User Registration
+### Fullstack Web Application
 
-Aplicação fullstack desenvolvida para cadastro e gerenciamento de usuários, integrando frontend moderno com backend Node.js e banco de dados via Prisma ORM.
+![React](https://img.shields.io/badge/Frontend-React-blue?logo=react)
+![Node](https://img.shields.io/badge/Backend-Node.js-green?logo=node.js)
+![Prisma](https://img.shields.io/badge/ORM-Prisma-black?logo=prisma)
+![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-purple)
 
-Projeto focado em prática real de desenvolvimento web, organização profissional de código e integração completa entre camadas.
+Aplicação **fullstack completa** para cadastro e gerenciamento de usuários,
+integrando **React frontend**, **API Node.js** e **banco de dados com Prisma ORM**.
 
+Projeto desenvolvido com foco em:
 
+✔ Experiência prática real  
+✔ Arquitetura organizada  
+✔ Integração frontend ↔ backend  
+✔ Portfólio profissional  
 
-## 💻 Tecnologias Utilizadas
+---
 
-### Frontend
+## 💻 Tecnologias
+
+### 🎨 Frontend
 - React + Vite
 - Hooks (useState, useEffect, useRef)
-- Axios para consumo de API
-- CSS responsivo customizado
+- Axios
+- CSS responsivo
 
-### Backend
+### ⚙️ Backend
 - Node.js
 - Express
 - Prisma ORM
-- Banco de dados relacional
+- Banco relacional
+
+---
 
 ## 📡 Funcionalidades
 
-✔ Cadastro de usuários  
-✔ Listagem dinâmica via API  
-✔ Edição de registros  
-✔ Exclusão de usuários  
-✔ Comunicação frontend ↔ backend  
-✔ Estrutura organizada para evolução do projeto  
+✅ Cadastro de usuários  
+✅ Listagem dinâmica  
+✅ Edição de registros  
+✅ Exclusão de usuários  
+✅ Integração completa API + Frontend  
 
+---
 
-## 📂 Estrutura do Projeto
+## 📂 Estrutura
 
 ```bash
 user-registration/
