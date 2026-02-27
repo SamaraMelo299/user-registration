@@ -4,10 +4,10 @@
 ![React](https://img.shields.io/badge/Frontend-React-blue?logo=react)
 ![Node](https://img.shields.io/badge/Backend-Node.js-green?logo=node.js)
 ![Prisma](https://img.shields.io/badge/ORM-Prisma-black?logo=prisma)
-![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-purple)
+![MongoDB](https://img.shields.io/badge/Database-MongoDB%20Atlas-47A248?logo=mongodb&logoColor=white)
 
 Aplicação **fullstack completa** para cadastro e gerenciamento de usuários,
-integrando **React frontend**, **API Node.js** e **banco de dados com Prisma ORM**.
+integrando **React frontend**, **API Node.js** e **MongoDB (Atlas) via Prisma ORM** para persistência de dados.
 
 Projeto desenvolvido com foco em:
 
@@ -30,7 +30,7 @@ Projeto desenvolvido com foco em:
 - Node.js
 - Express
 - Prisma ORM
-- Banco relacional
+- MongoDB Atlas
 
 ---
 
@@ -86,17 +86,6 @@ Este projeto foi desenvolvido para:
 
 - Simular um fluxo real de desenvolvimento web
 
-
-## 🔮 Próximos Passos
-Deploy completo da aplicação
-
-- Autenticação de usuários
-
-- Melhorias em UI/UX
-
-- Validações mais robustas
-
-- Integração com banco em cloud
 
 
 ## 👩‍💻 Desenvolvido por
